@@ -2,10 +2,10 @@
 
 ## 📸 Dashboard Preview
 
-![Dashboard page 1](images/dashboard_1_problem.png)
-![Dashboard page 2](images/dashboard_2_when_fraud_happens.png)
-![Dashboard page 3](images/dashboard_3_rules_and_tiers.png)
-![Dashboard page 4](images/dashboard_4_patterns_hold.png)
+![Dashboard page 1](dashboard_1_problem.png)
+![Dashboard page 2](dashboard_2_when_fraud_happens.png)
+![Dashboard page 3](dashboard_3_rules_and_tiers.png)
+![Dashboard page 4](dashboard_4_patterns_hold.png)
 
 ## 📊 Project Overview
 
